@@ -80,10 +80,13 @@ EN ATTENTE   (boucle)
 
 **Ordre des 6 doigts** (index dans les tableaux de registres) :
 ```
-[0] auriculaire   [1] annulaire   [2] majeur   [3] index   [4] pouce-flexion   [5] pouce-rotation
+[0] auriculaire     [1] annulaire   [2] majeur          [3] index   
+[4] pouce-flexion   [5] pouce-rotation
 ```
 
-## ⚠️ Difficultés & solutions rencontrées
+## Premier test (cliquez sur l'image)
+
+[![Démo shake_hand.py](https://thumb.photo-ac.com/85/855da821a295d451eb51469beb00d394_t.jpeg)](https://youtube.com/shorts/c3hc7t0n-mU?feature=share)
 
 ### Approche par force (`FORCE_ACT`) abandonnée
 - **Problème** : une première version tentait de détecter le contact via la force lue (registre `1582`), avec une "baseline" calibrée au démarrage pour soustraire le bruit de fond.
